@@ -13,14 +13,14 @@ Enlace al documento grupal: [Ver Documento](https://witty-column-805.notion.site
 
 ## Documentos Post Mortem Individuales
 
-### Estudiante 1: [David Santiago Ortiz Almanza]
+### Estudiante 1: David Santiago Ortiz Almanza
 
 - **Documento Post Mortem**: [Ver Análisis](#)
 
-### Estudiante 2: [David Santiago Vargas Prada]
+### Estudiante 2: David Santiago Vargas Prada
 
 - **Documento Post Mortem**: [Ver Análisis](https://witty-column-805.notion.site/Documento-POST-MORTEM-Individual-5ee03eb8ba2e4d1aa102bbc20754c51b?pvs=4)
 
-### Estudiante 3: [Daniel Villar González]
+### Estudiante 3: Daniel Villar González
 
 - **Documento Post Mortem**: [Ver Análisis](#)

@@ -2,32 +2,26 @@
 
 ## Documento Grupal
 
-Enlace al documento grupal: [Ver Documento](#)
+Enlace al documento grupal: [Ver Documento](https://witty-column-805.notion.site/AN-LISIS-DE-ARQUITECTURA-Y-POST-MORTEM-GRUPAL-aaddeb25d553406d9bcc3122b4af6ce0)
 
-## Juegos Publicados
+## Juegos Publicado
 
-1. **[Nombre del Juego 1]**
-   - Descripción: [Breve descripción del juego]
-   - Enlace al juego: [Jugar Ahora](#)
+1. **[INVADERS OG]**
+   - Descripción: [Sumérgete en INVADERS OG, una reinterpretación vibrante del clásico Galaxian.]
+   - Enlace al juego: [Jugar Ahora](https://snowartz.itch.io/invaders-og)
 
-2. **[Nombre del Juego 2]**
-   - Descripción: [Breve descripción del juego]
-   - Enlace al juego: [Jugar Ahora](#)
-
-3. **[Nombre del Juego 3]**
-   - Descripción: [Breve descripción del juego]
-   - Enlace al juego: [Jugar Ahora](#)
 
 ## Documentos Post Mortem Individuales
 
-### Estudiante 1: [Nombre del Estudiante 1]
+### Estudiante 1: [David Santiago Ortiz Almanza]
 
 - **Documento Post Mortem**: [Ver Análisis](#)
 
-### Estudiante 2: [Nombre del Estudiante 2]
+### Estudiante 2: [David Santiago Vargas Prada]
 
-- **Documento Post Mortem**: [Ver Análisis](#)
+- **Documento Post Mortem**: [Ver Análisis](
+[Uploading Documento_POST-MORTEM_Individual.pdf…])
 
-### Estudiante 3: [Nombre del Estudiante 3]
+### Estudiante 3: [Daniel Villar González]
 
 - **Documento Post Mortem**: [Ver Análisis](#)

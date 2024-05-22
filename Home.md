@@ -24,3 +24,6 @@ Enlace al documento grupal: [Ver Documento](https://witty-column-805.notion.site
 ### Estudiante 3: Daniel Villar González
 
 - **Documento Post Mortem**: [Ver Análisis](#)
+
+## Video del gameplay
+[Game Play](https://youtu.be/K0ASbobcfcA?si=gwg6TjWpkba7gBHo)

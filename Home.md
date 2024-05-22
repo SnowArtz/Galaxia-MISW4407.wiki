@@ -29,3 +29,7 @@ Enlace al documento grupal: [Ver Documento](https://witty-column-805.notion.site
 
 ## Video del gameplay
 - **Video del juego**: [Game Play](https://youtu.be/K0ASbobcfcA?si=gwg6TjWpkba7gBHo)
+
+
+## Video Explicativo
+- **Video de sustentación**: [Video](https://youtu.be/QSaSPPWPKAQ)

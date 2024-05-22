@@ -7,7 +7,7 @@ Enlace al documento grupal: [Ver Documento](https://witty-column-805.notion.site
 ## Juegos Publicado
 
 1. **[INVADERS OG]**
-   - Descripción: [Sumérgete en INVADERS OG, una reinterpretación vibrante del clásico Galaxian.]
+   - Descripción: Sumérgete en INVADERS OG, una reinterpretación vibrante del clásico Galaxian.
    - Enlace al juego: [Jugar Ahora](https://snowartz.itch.io/invaders-og)
 
 

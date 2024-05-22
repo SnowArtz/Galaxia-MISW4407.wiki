@@ -20,7 +20,7 @@ Enlace al documento grupal: [Ver Documento](https://witty-column-805.notion.site
 ### Estudiante 2: [David Santiago Vargas Prada]
 
 - **Documento Post Mortem**: [Ver Análisis](
-[Uploading Documento_POST-MORTEM_Individual.pdf…])
+[https://witty-column-805.notion.site/Documento-POST-MORTEM-Individual-5ee03eb8ba2e4d1aa102bbc20754c51b?pvs=4)
 
 ### Estudiante 3: [Daniel Villar González]
 

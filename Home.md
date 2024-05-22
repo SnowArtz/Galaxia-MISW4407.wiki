@@ -4,7 +4,7 @@
 
 Enlace al documento grupal: [Ver Documento](https://witty-column-805.notion.site/AN-LISIS-DE-ARQUITECTURA-Y-POST-MORTEM-GRUPAL-aaddeb25d553406d9bcc3122b4af6ce0)
 
-## Juegos Publicado
+## Juego Publicado
 
 1. **INVADERS OG**
    - Descripción: Sumérgete en INVADERS OG, una reinterpretación vibrante del clásico Galaxian.

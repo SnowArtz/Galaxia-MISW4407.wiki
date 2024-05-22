@@ -15,16 +15,15 @@ Enlace al documento grupal: [Ver Documento](https://witty-column-805.notion.site
 
 ### Estudiante 1: David Santiago Ortiz Almanza
 
-- **Documento Post Mortem**: [Ver Análisis](https://subdued-dresser-dae.notion.site/DOCUMENTO-POST-MORTEM-INDIVIDUAL-cb10a3e711734389b706ec2df0472466)
+- **Documento Post Mortem**: [Documento](https://subdued-dresser-dae.notion.site/DOCUMENTO-POST-MORTEM-INDIVIDUAL-cb10a3e711734389b706ec2df0472466)
 
 ### Estudiante 2: David Santiago Vargas Prada
 
-- **Documento Post Mortem**: [Ver Análisis](https://witty-column-805.notion.site/Documento-POST-MORTEM-Individual-5ee03eb8ba2e4d1aa102bbc20754c51b?pvs=4)
+- **Documento Post Mortem**: [Documento](https://witty-column-805.notion.site/Documento-POST-MORTEM-Individual-5ee03eb8ba2e4d1aa102bbc20754c51b?pvs=4)
 
 ### Estudiante 3: Daniel Villar González
 
-- **Documento Post Mortem**:
-[Post-mortem individual.pdf](https://github.com/SnowArtz/Galaxia-MISW4407/files/15397608/Post-mortem.individual.pdf)
+- **Documento Post Mortem**: [Documento](https://github.com/SnowArtz/Galaxia-MISW4407/files/15397608/Post-mortem.individual.pdf)
 
 
 ## Video del gameplay

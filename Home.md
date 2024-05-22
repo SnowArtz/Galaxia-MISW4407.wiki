@@ -15,7 +15,7 @@ Enlace al documento grupal: [Ver Documento](https://witty-column-805.notion.site
 
 ### Estudiante 1: David Santiago Ortiz Almanza
 
-- **Documento Post Mortem**: [Ver Análisis](#)
+- **Documento Post Mortem**: [Ver Análisis](https://subdued-dresser-dae.notion.site/DOCUMENTO-POST-MORTEM-INDIVIDUAL-cb10a3e711734389b706ec2df0472466)
 
 ### Estudiante 2: David Santiago Vargas Prada
 

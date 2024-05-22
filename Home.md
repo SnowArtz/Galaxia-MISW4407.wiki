@@ -26,4 +26,4 @@ Enlace al documento grupal: [Ver Documento](https://witty-column-805.notion.site
 - **Documento Post Mortem**: [Ver Análisis](#)
 
 ## Video del gameplay
-[Game Play](https://youtu.be/K0ASbobcfcA?si=gwg6TjWpkba7gBHo)
+- **Video del juego**:[Game Play](https://youtu.be/K0ASbobcfcA?si=gwg6TjWpkba7gBHo)
